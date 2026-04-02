@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon server.js",
-    "start": "node server.js"
+    "dev": "node init && nodemon server.js",
+    "start": "node init && node server.js"
   },
   "keywords": [],
   "author": "",
@@ -15,7 +15,6 @@
     "@google/generative-ai": "^0.24.1",
     "ai": "^6.0.143",
     "cors": "^2.8.6",
-    "dotenv": "^17.4.0",
     "express": "^5.2.1"
   },
   "devDependencies": {
